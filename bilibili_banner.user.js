@@ -6,8 +6,8 @@
 // @run-at       document-start
 // @grant        none
 // @version      1.4.1
-// @updateURL    https://raw.githubusercontent.com/ZhenyuC-Dev/userscripts/main/bilibili_banner.user.js
-// @downloadURL  https://raw.githubusercontent.com/ZhenyuC-Dev/userscripts/main/bilibili_banner.user.js
+// @updateURL    https://github.com/ZhenyuC-Dev/userscripts/releases/latest/download/bilibili_banner.user.js
+// @downloadURL  https://github.com/ZhenyuC-Dev/userscripts/releases/latest/download/bilibili_banner.user.js
 // ==/UserScript==
 
 (function () {

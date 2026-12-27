@@ -9,8 +9,8 @@
 // @grant        none
 // @run-at       document-start
 // @version      1.1.1
-// @updateURL    https://raw.githubusercontent.com/ZhenyuC-Dev/userscripts/main/bilibili.user.js
-// @downloadURL  https://raw.githubusercontent.com/ZhenyuC-Dev/userscripts/main/bilibili.user.js
+// @updateURL    https://github.com/ZhenyuC-Dev/userscripts/releases/latest/download/bilibili.user.js
+// @downloadURL  https://github.com/ZhenyuC-Dev/userscripts/releases/latest/download/bilibili.user.js
 // ==/UserScript==
 
 (function () {

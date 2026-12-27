@@ -6,8 +6,8 @@
 // @match        https://gemini.google.com/*
 // @grant        none
 // @version      1.1.1
-// @updateURL    https://raw.githubusercontent.com/ZhenyuC-Dev/userscripts/main/gemini_confirm_new_chat.user.js
-// @downloadURL  https://raw.githubusercontent.com/ZhenyuC-Dev/userscripts/main/gemini_confirm_new_chat.user.js
+// @updateURL    https://github.com/ZhenyuC-Dev/userscripts/releases/latest/download/gemini_confirm_new_chat.user.js
+// @downloadURL  https://github.com/ZhenyuC-Dev/userscripts/releases/latest/download/gemini_confirm_new_chat.user.js
 // ==/UserScript==
 
 (function() {

@@ -9,8 +9,8 @@
 // @noframes
 // @grant        none
 // @version      1.3.4
-// @updateURL    https://raw.githubusercontent.com/ZhenyuC-Dev/userscripts/main/aistudio_select_chinese_instructions.user.js
-// @downloadURL  https://raw.githubusercontent.com/ZhenyuC-Dev/userscripts/main/aistudio_select_chinese_instructions.user.js
+// @updateURL    https://github.com/ZhenyuC-Dev/userscripts/releases/latest/download/aistudio_select_chinese_instructions.user.js
+// @downloadURL  https://github.com/ZhenyuC-Dev/userscripts/releases/latest/download/aistudio_select_chinese_instructions.user.js
 // ==/UserScript==
 
 (async () => {

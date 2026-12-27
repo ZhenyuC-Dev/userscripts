@@ -4,8 +4,8 @@
 // @grant        none
 // @run-at       document-idle
 // @version      1.0.0
-// @updateURL    https://raw.githubusercontent.com/ZhenyuC-Dev/userscripts/main/gemini_banner_remover.user.js
-// @downloadURL  https://raw.githubusercontent.com/ZhenyuC-Dev/userscripts/main/gemini_banner_remover.user.js
+// @updateURL    https://github.com/ZhenyuC-Dev/userscripts/releases/latest/download/gemini_banner_remover.user.js
+// @downloadURL  https://github.com/ZhenyuC-Dev/userscripts/releases/latest/download/gemini_banner_remover.user.js
 // ==/UserScript==
 
 (function() {

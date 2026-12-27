@@ -1,0 +1,31 @@
+name: Publish standalone userscripts
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: userscript-releases
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Version individual files and create the import archive
+        run: python3 release.py
+      - name: Publish ZIP and standalone files together
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="scripts-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          gh release create "$tag" dist/* --target "$GITHUB_SHA" --latest \
+            --title "Userscripts ${GITHUB_RUN_NUMBER}.${GITHUB_RUN_ATTEMPT}" \
+            --notes "Import userscripts.zip once. Each script updates separately."

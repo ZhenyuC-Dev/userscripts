@@ -5,8 +5,8 @@
 // @run-at       document-start
 // @grant        GM_addStyle
 // @version      1.0.1
-// @updateURL    https://raw.githubusercontent.com/ZhenyuC-Dev/userscripts/main/aistudio_hide_frozen_lake.user.js
-// @downloadURL  https://raw.githubusercontent.com/ZhenyuC-Dev/userscripts/main/aistudio_hide_frozen_lake.user.js
+// @updateURL    https://github.com/ZhenyuC-Dev/userscripts/releases/latest/download/aistudio_hide_frozen_lake.user.js
+// @downloadURL  https://github.com/ZhenyuC-Dev/userscripts/releases/latest/download/aistudio_hide_frozen_lake.user.js
 // ==/UserScript==
 
 GM_addStyle(`
