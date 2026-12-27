@@ -25,7 +25,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          tag="scripts-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          # The first numbered release is v0.1. Ignore legacy run IDs.
+          last=$(git tag --list 'v0.*' --sort=-version:refname | grep -Ex 'v0[.][0-9]+' | head -1 || true)
+          minor=${last#v0.}
+          version="0.$(( ${minor:-0} + 1 ))"
+          tag="v$version"
           gh release create "$tag" dist/* --target "$GITHUB_SHA" --latest \
-            --title "Userscripts ${GITHUB_RUN_NUMBER}.${GITHUB_RUN_ATTEMPT}" \
+            --title "Userscripts $version" \
             --notes "Import userscripts.zip once. Each script updates separately."
