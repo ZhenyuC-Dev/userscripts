@@ -27,3 +27,7 @@ the individual links above. Local settings and deletions stay browser-specific.
 On pushes to `main`, GitHub Actions generates standalone release files and
 a ZIP. Each version uses the public commit count at that file's last change.
 Install from releases so the generated version and update links are used.
+
+If Safari automatically expands the ZIP, use the original archive from
+Downloads or turn off automatic opening of downloaded files before downloading
+it again. Review the selected scripts in the import preview before confirming.
